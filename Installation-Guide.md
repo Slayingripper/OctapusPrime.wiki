@@ -1,8 +1,8 @@
 # Installation Guide
 
-> All commands assume Debian/Ubuntu. Adjust for your distro as needed.
+> All commands assume Debian/Ubuntu. You can adjust for your distro as needed.
 
-## 1. Systemâ€‘level Packages
+## 1. System level Packages
 
 ```bash
 sudo apt update && sudo apt upgrade -y
